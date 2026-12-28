@@ -15,11 +15,11 @@ const sections: Section[] = [
   {
     id: '1',
     title: '1. Introdução e Controlador',
-    content: `A Lapid Studio ("Lapid", "nós", "nosso") respeita sua privacidade e está comprometida com a proteção dos seus dados pessoais, em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 – "LGPD") e demais legislações aplicáveis.
+    content: `A Lapid ("Lapid", "nós", "nosso") respeita sua privacidade e está comprometida com a proteção dos seus dados pessoais, em conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 – "LGPD") e demais legislações aplicáveis.
 
 Esta Política de Privacidade descreve como coletamos, utilizamos, armazenamos e compartilhamos seus dados pessoais quando você acessa nosso site (lapid.com.br) ou utiliza nossa plataforma de gestão para studios de piercing e estética.
 
-Controlador dos dados: Lapid Studio
+Controlador dos dados: Lapid
 Contato do DPO / Encarregado: contato@lapid.com.br`,
   },
   {
@@ -167,7 +167,7 @@ A data da última atualização é sempre indicada no início desta Política. R
   {
     id: '11',
     title: '11. Encarregado de Dados (DPO) e Contato',
-    content: `Nos termos do art. 41 da LGPD, o Encarregado pelo Tratamento de Dados Pessoais (DPO) da Lapid Studio pode ser contactado pelo seguinte canal:
+    content: `Nos termos do art. 41 da LGPD, o Encarregado pelo Tratamento de Dados Pessoais (DPO) da Lapid pode ser contactado pelo seguinte canal:
 
 E-mail: contato@lapid.com.br
 Assunto sugerido: [LGPD] + descrição do pedido
@@ -256,7 +256,7 @@ export function Privacidade() {
           }}
         >
           <p style={{ fontSize: '15px', color: '#444', lineHeight: 1.75, margin: 0 }}>
-            O <strong>Lapid Studio</strong> acredita que privacidade é um direito fundamental. Esta Política explica de forma clara e transparente quais dados coletamos, como os utilizamos, com quem os compartilhamos e quais são os seus direitos como titular. Em caso de dúvidas, entre em contato em{' '}
+            A <strong>Lapid</strong> acredita que privacidade é um direito fundamental. Esta Política explica de forma clara e transparente quais dados coletamos, como os utilizamos, com quem os compartilhamos e quais são os seus direitos como titular. Em caso de dúvidas, entre em contato em{' '}
             <a href="mailto:contato@lapid.com.br" style={{ color: '#9D7147', textDecoration: 'none' }}>
               contato@lapid.com.br
             </a>.
