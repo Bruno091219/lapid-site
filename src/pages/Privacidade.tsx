@@ -1,4 +1,4 @@
-import { Header } from '../components/Header';
+import { LegalHeader } from '../components/LegalHeader';
 import { Footer } from '../components/Footer';
 
 const LAST_UPDATE = '1º de junho de 2025';
@@ -181,7 +181,7 @@ Caso não obtenha uma resposta satisfatória ou entenda que o tratamento de seus
 export function Privacidade() {
   return (
     <div style={{ background: '#FAFAF8', minHeight: '100vh' }}>
-      <Header />
+      <LegalHeader />
 
       {/* Hero */}
       <section
@@ -205,7 +205,7 @@ export function Privacidade() {
           <a
             href="/"
             style={{
-              display: 'inline-flex', alignItems: 'center', gap: '6px',
+              display: 'flex', width: 'fit-content', alignItems: 'center', gap: '6px',
               fontSize: '13px', color: 'rgba(190,168,133,0.6)', textDecoration: 'none',
               marginBottom: '24px', transition: 'color 0.15s',
             }}
