@@ -132,7 +132,7 @@ export function Footer() {
           }}
         >
           <p style={{ fontSize: '13px', color: 'rgba(255,255,255,0.25)', margin: 0 }}>
-            © {new Date().getFullYear()} Lapid Studio. Todos os direitos reservados.
+            © {new Date().getFullYear()} Lapid. Todos os direitos reservados.
           </p>
           <div style={{ display: 'flex', gap: '20px' }}>
             {[

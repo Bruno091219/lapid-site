@@ -7,7 +7,7 @@ const sections = [
   {
     id: '1',
     title: '1. Objeto do Contrato',
-    content: `O presente instrumento regula os termos e condições de uso da plataforma Lapid Studio ("Plataforma"), um software de gestão desenvolvido e operado por Lapid Studio ("Lapid", "nós"), destinado a studios de piercing, estética e serviços correlatos ("Studio" ou "Usuário").
+    content: `O presente instrumento regula os termos e condições de uso da plataforma Lapid ("Plataforma"), um software de gestão desenvolvido e operado por Lapid ("Lapid", "nós"), destinado a studios de piercing, estética e serviços correlatos ("Studio" ou "Usuário").
 
 Ao acessar ou utilizar a Plataforma, o Usuário declara ter lido, compreendido e aceito integralmente estes Termos de Uso. Caso não concorde com qualquer disposição, deverá cessar imediatamente o uso da Plataforma.`,
   },
@@ -74,7 +74,7 @@ Ao acessar ou utilizar a Plataforma, o Usuário declara ter lido, compreendido e
   {
     id: '6',
     title: '6. Propriedade Intelectual',
-    content: `6.1. A Plataforma Lapid Studio, incluindo seu código-fonte, design, interface, arquitetura, marcas, logotipos, textos, funcionalidades e demais elementos, é de propriedade exclusiva da Lapid e está protegida pela Lei nº 9.610/1998 (Lei de Direitos Autorais), Lei nº 9.279/1996 (Lei de Propriedade Industrial) e demais normas aplicáveis.
+    content: `6.1. A Plataforma Lapid, incluindo seu código-fonte, design, interface, arquitetura, marcas, logotipos, textos, funcionalidades e demais elementos, é de propriedade exclusiva da Lapid e está protegida pela Lei nº 9.610/1998 (Lei de Direitos Autorais), Lei nº 9.279/1996 (Lei de Propriedade Industrial) e demais normas aplicáveis.
 
 6.2. A contratação de qualquer plano concede ao Usuário uma licença limitada, não exclusiva, não sublicenciável, intransferível e revogável para utilizar a Plataforma, exclusivamente para as finalidades próprias do Studio, pelo prazo de vigência do plano contratado.
 
@@ -214,7 +214,7 @@ export function Termos() {
           }}
         >
           <p style={{ fontSize: '15px', color: '#444', lineHeight: 1.75, margin: 0 }}>
-            Bem-vindo ao <strong>Lapid Studio</strong>. Estes Termos de Uso regulam o acesso e a utilização da nossa plataforma de gestão para studios de piercing e estética. Leia com atenção antes de criar sua conta. Ao utilizar o Lapid Studio, você concorda com todas as condições descritas neste documento.
+            Bem-vindo à <strong>Lapid</strong>. Estes Termos de Uso regulam o acesso e a utilização da nossa plataforma de gestão para studios de piercing e estética. Leia com atenção antes de criar sua conta. Ao utilizar a Lapid, você concorda com todas as condições descritas neste documento.
           </p>
         </div>
 

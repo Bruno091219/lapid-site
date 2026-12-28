@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <polygon points="34,12 66,12 50,33" fill="#F7F4EF" stroke="#5F4429" stroke-width="0.6" stroke-opacity="0.4" stroke-linejoin="round"/>
-  <polygon points="34,12 10,38 50,33" fill="#BEA885" stroke="#5F4429" stroke-width="0.6" stroke-opacity="0.4" stroke-linejoin="round"/>
-  <polygon points="66,12 90,38 50,33" fill="#9D7147" stroke="#5F4429" stroke-width="0.6" stroke-opacity="0.4" stroke-linejoin="round"/>
-  <polygon points="10,38 32,38 50,92" fill="#9D7147" stroke="#5F4429" stroke-width="0.6" stroke-opacity="0.4" stroke-linejoin="round"/>
-  <polygon points="32,38 50,38 50,92" fill="#BEA885" stroke="#5F4429" stroke-width="0.6" stroke-opacity="0.4" stroke-linejoin="round"/>
-  <polygon points="50,38 68,38 50,92" fill="#9D7147" fill-opacity="0.88" stroke="#5F4429" stroke-width="0.6" stroke-opacity="0.4" stroke-linejoin="round"/>
-  <polygon points="68,38 90,38 50,92" fill="#5F4429" stroke="#5F4429" stroke-width="0.6" stroke-opacity="0.3" stroke-linejoin="round"/>
-  <path d="M76 15 L78 20 L83 22 L78 24 L76 29 L74 24 L69 22 L74 20 Z" fill="#F7F4EF"/>
-</svg>
+<svg viewBox="0 0 328 408" role="img" aria-label="Lapid" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-16.00 -36.00) scale(1.00000)"><g stroke="#6b4d30" stroke-opacity="0.25" stroke-width="1" stroke-linejoin="round"><polygon points="110,60 250,60 214,120 146,120" fill="#e6d5bb"/><polygon points="110,60 146,120 70,150 40,150" fill="#c8a878"/><polygon points="250,60 320,150 290,150 214,120" fill="#8a6440"/><polygon points="40,150 70,150 146,120 120,150" fill="#f0e2c8"/><polygon points="320,150 290,150 214,120 240,150" fill="#7a5738"/><polygon points="146,120 214,120 240,150 120,150" fill="#f5ebd8"/><polygon points="40,150 120,150 180,420" fill="#8a6440"/><polygon points="120,150 180,150 180,420" fill="#c8a878"/><polygon points="240,150 180,150 180,420" fill="#9D7147"/><polygon points="320,150 240,150 180,420" fill="#5f4429"/></g><path d="M110,60 L250,60 L320,150 L180,420 L40,150 Z" fill="none" stroke="#7a5738" stroke-width="2.5" stroke-linejoin="round"/></g></svg>
